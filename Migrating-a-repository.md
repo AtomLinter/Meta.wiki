@@ -9,6 +9,8 @@ This method will require giving ownership of your repository to one of the AtomL
 1. Go to Settings -> Danger Zone -> Transfer ownership
 2. Transfer the ownership to the AtomLinter owner you are working with.
 3. Wait for them to move the repository to the AtomLinter organization and add you as an owner to the team responsible for the repository.
+4. Fix the repository path in `package.json` and anywhere else it is mentioned (README.md) and commit your changes.
+5. Publish a new release.
 
 ## Clone and publish
 
