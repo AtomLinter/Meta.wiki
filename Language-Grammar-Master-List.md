@@ -7,3 +7,11 @@ If your provider is using `activationHooks` to delay the package loading till it
   * `atom-django`
 * Ruby
   * `language-ruby`
+* Javascript
+  * `language-javascript`
+* YAML
+  * `language-yaml`
+* CoffeeScript
+  * `language-coffee-script`
+* ShellScript
+  * `language-shellscript`
