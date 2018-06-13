@@ -4,11 +4,11 @@ To migrate an existing linter repository to the AtomLinter organization a few di
 
 ## Transfer ownership on GitHub
 
-This method will require giving ownership of your repository to one of the AtomLinter owners so they can transfer it over for you.
+This method is very much preferred, as any attempt to access the old location will automatically be redirected to the new spot.
 
-1. Go to Settings -> Danger Zone -> Transfer ownership
-2. Transfer the ownership to the AtomLinter owner you are working with.
-3. Wait for them to move the repository to the AtomLinter organization and add you as a Team maintainer to the team responsible for the repository, as well as explicit Admin rights (equivalent to Owner) to the repository.
+1. Have a organization owner add you as a member of the organization.
+2. Go to Settings -> Danger Zone -> Transfer ownership
+3. Transfer the ownership of the repository to the `AtomLinter` organization.
 4. Fix the repository path in `package.json` and anywhere else it is mentioned (`README.md`) and commit your changes.
 5. Publish a new release.
 
